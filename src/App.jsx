@@ -34,12 +34,12 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import Navbar from './Components/Navbar';
-import Login from './pages/Loginpage';
-import Register from './pages/Registerpage';
-import Home from './pages/Homepage';
-import About from './pages/Aboutpage';
-import Tour from './pages/Tourpage';
-import Contact from './pages/Contactpage';
+import Login from './Pages/Loginpage';
+import Register from './Pages/Registerpage';
+import Home from './Pages/Homepage';
+import About from './Pages/Aboutpage';
+import Tour from './Pages/Tourpage';
+import Contact from './Pages/Contactpage';
 
 // Protected Route Component
 const ProtectedRoute = ({ children }) => {
